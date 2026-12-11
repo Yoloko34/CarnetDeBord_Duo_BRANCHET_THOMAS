@@ -5,4 +5,4 @@ J'essaie de corrompre mon prof avec un kinder-bueno est ce que c'est une bonne c
 Carnet de bord de Branchet Yohan :
 
 Je m'appel Theodore, je suis en première année d'informatique à l'epsi
-
+salut c'est kyniops
