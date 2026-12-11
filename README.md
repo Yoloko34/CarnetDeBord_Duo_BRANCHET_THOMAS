@@ -1,6 +1,6 @@
 # Carnet de bord
 Projet : Mon carnet Git
-Une journée ordinaire, avec un prof extraordinaire…
+J'essaie de corrompre mon prof avec un kinder-bueno est ce que c'est une bonne chose ?
 
 Carnet de bord de Branchet Yohan :
 
